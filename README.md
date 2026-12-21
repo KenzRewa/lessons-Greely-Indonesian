@@ -16,3 +16,6 @@ Workflow GitHub Actions membangun website, Windows installer, dan Android debug 
 
 ## Catatan
 Firebase belum dikonfigurasi otomatis karena membutuhkan project dan kredensial milik pemilik. Website dan login tidak akan berfungsi penuh sebelum konfigurasi tersebut. Contoh ini starter MVP, bukan sistem produksi yang sudah diaudit.
+
+
+Build automation: GitHub Actions workflow `Build web APK and EXE` runs on pushes to main.
